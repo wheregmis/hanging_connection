@@ -1,0 +1,11 @@
+[package]
+name = "hanging_connection"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+env_logger = "0.11.8"
+tokio = { version = "1.47.1", features = ["full", "time"] }
+tokio-modbus = { git = "https://github.com/wheregmis/tokio-modbus.git", branch = "fix_hanging_connection", features = [
+    "tcp-server",
+] }
